@@ -3,6 +3,7 @@
 ## Overview
 
 An independently implemented Fully Connected Neural Network for image classification, developed using NumPy and SciPy without deep learning frameworks.
+
 The project focuses on classifying 28×28 grayscale images of clothing items into 10 categories, using a neural network implemented from scratch.
 
 ## Methodology
