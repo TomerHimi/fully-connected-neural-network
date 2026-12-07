@@ -8,10 +8,11 @@ The project focuses on classifying 28×28 grayscale images of clothing items int
 
 ## Methodology
 
-- Data preprocessing and pixel normalization to the [0,1] range.
-- Implementation of a three-layer fully connected neural network with 784 input neurons, 40 hidden neurons, and 10 output neurons.
-- Implementation of forward propagation using Sigmoid and Softmax activation functions.
-- Manual implementation of backpropagation and gradient calculations.
-- Weight and bias initialization using random values drawn from a normal distribution.
-- Model training using mini-batch gradient descent with a learning rate of 0.04 and a batch size of 28.
-- Training over 100 epochs and generation of predictions for the test set.
+- Normalization of training images to the [0,1] range.
+- Implementation of a three-layer neural network (784–40–10) with Sigmoid hidden activation and Softmax output.
+- Manual implementation of forward propagation, backpropagation, and gradient updates.
+- Training with mini-batch gradient descent using a learning rate of 0.04, batch size of 28, and 100 epochs.
+
+## Usage
+
+Place `train_x`, `train_y`, and `test_x` in the project directory, then run `python main.py` to train the network and generate `test_y`.
