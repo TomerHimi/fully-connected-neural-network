@@ -1,8 +1,6 @@
-"""
-Created on Sat Dec 12 14:02:14 2020
-@author: Tomer Himi
+# Developed by Tomer Himi.
+# Copyright (c) 2020. All rights reserved.
 
-"""
 import numpy as np
 import random
 from scipy.special import expit
