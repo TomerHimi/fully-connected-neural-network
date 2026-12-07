@@ -15,4 +15,4 @@ The project focuses on classifying 28×28 grayscale images of clothing items int
 
 ## Usage
 
-Run `main.py` to train the network using `train_x` and `train_y`, and generate the predicted labels for `test_x` in `test_y`.
+Run `main.py` to train the neural network on the training examples in `train_x` and their corresponding labels in `train_y`. The trained model then predicts labels for the test examples in `test_x` and saves the predictions to `test_y`.
