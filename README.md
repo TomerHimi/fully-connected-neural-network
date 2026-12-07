@@ -15,4 +15,4 @@ The project focuses on classifying 28×28 grayscale images of clothing items int
 
 ## Usage
 
-Place `train_x`, `train_y`, and `test_x` in the project directory, then run `python main.py` to train the network and generate `test_y`.
+Run `main.py` to train the network using `train_x` and `train_y`, and generate the predicted labels for `test_x` in `test_y`.
