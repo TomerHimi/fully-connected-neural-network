@@ -161,7 +161,7 @@ def output_before_softmax(data_x):
     return x
 
 def main():
-    train_x = np.loadtxt("train_x")
+    train_x = np.loadtxt("train_x.bz2")
     train_y = np.loadtxt("train_y")
     test_data = np.loadtxt("test_x")
     #pre-proccesing 
