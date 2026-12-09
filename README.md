@@ -8,7 +8,7 @@ The project focuses on classifying 28×28 grayscale images of clothing items int
 
 ## Methodology
 
-- Normalization of training images to the [0,1] range.
+- Normalization of training and test images to the [0,1] range.
 - Implementation of a three-layer neural network (784–40–10) with Sigmoid hidden activation and Softmax output.
 - Manual implementation of forward propagation, backpropagation, and gradient updates.
 - Training with mini-batch gradient descent using a learning rate of 0.04, batch size of 28, and 100 epochs.
