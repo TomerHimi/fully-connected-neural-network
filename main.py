@@ -166,6 +166,7 @@ def main():
     test_data = np.loadtxt("test_x")
     #pre-proccesing 
     normalized_data = normalization(train_x)
+    normalized_test_data = normalization(test_data)
     labels = [vectorized_label(y) for y in train_y]
     labels = [np.reshape(x, (1, labels_num)) for x in labels]
     data = list(zip(normalized_data, labels))
@@ -174,7 +175,7 @@ def main():
     #training step
     train_logistic_regression(training_data, validation_data)
     #testing step
-    result = test_labels(test_data)
+    result = test_labels(normalized_test_data)
     a = np.asarray(result)
     np.savetxt("test_y", a, fmt = "%d", delimiter = "")
 
